@@ -1,0 +1,68 @@
+[
+  {
+    "id": "agumon", "name": "Agumon", "stage": "Rookie", "attribute": "Fire", "type": "Vaccine",
+    "evolvesFrom": [], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "guilmon", "name": "Guilmon", "stage": "Rookie", "attribute": "Fire", "type": "Virus",
+    "evolvesFrom": [], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "solarmon", "name": "Solarmon", "stage": "Rookie", "attribute": "Light", "type": "Vaccine",
+    "evolvesFrom": [], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "impmon", "name": "Impmon", "stage": "Rookie", "attribute": "Dark", "type": "Virus",
+    "evolvesFrom": [], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "meramon", "name": "Meramon", "stage": "Champion", "attribute": "Fire", "type": "Data",
+    "evolvesFrom": ["agumon", "guilmon", "solarmon"],
+    "req": { "level": 14, "atk": 40 },
+    "moves": [
+      { "name": "Burning Fist", "level": 1, "attribute": "Fire", "kind": "Physical", "source": "native" },
+      { "name": "Wolkenapalm II", "level": 18, "attribute": "Fire", "kind": "Physical", "source": "inherited" },
+      { "name": "Burst Flame II", "level": 25, "attribute": "Fire", "kind": "Magic", "source": "inherited" }
+    ],
+    "verified": true
+  },
+  {
+    "id": "burninggreymon", "name": "BurningGreymon", "stage": "Ultimate", "attribute": "Fire", "type": "Free",
+    "evolvesFrom": ["meramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "skullmeramon", "name": "SkullMeramon", "stage": "Ultimate", "attribute": "Fire", "type": "Data",
+    "evolvesFrom": ["meramon"], "req": {},
+    "moves": [
+      { "name": "Heavy Metal Fire", "level": 1, "attribute": "Fire", "kind": "Physical", "source": "native" },
+      { "name": "Speed Break", "level": 15, "attribute": "Neutral", "kind": "Support", "source": "inherited" },
+      { "name": "Physical Drain", "level": 25, "attribute": "Neutral", "kind": "Physical", "source": "inherited" },
+      { "name": "Comet Hammer III", "level": 35, "attribute": "Earth", "kind": "Physical", "source": "inherited" }
+    ],
+    "verified": false
+  },
+  {
+    "id": "panjyamon", "name": "Panjyamon", "stage": "Ultimate", "attribute": "Water", "type": "Vaccine",
+    "evolvesFrom": ["meramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "bluemeramon", "name": "BlueMeramon", "stage": "Ultimate", "attribute": "Fire", "type": "Virus",
+    "evolvesFrom": ["meramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "gankoomon", "name": "Gankoomon", "stage": "Mega", "attribute": "Fire", "type": "Data",
+    "evolvesFrom": ["skullmeramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "beelzemon", "name": "Beelzemon", "stage": "Mega", "attribute": "Dark", "type": "Virus",
+    "evolvesFrom": ["skullmeramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "boltmon", "name": "Boltmon", "stage": "Mega", "attribute": "Electric", "type": "Data",
+    "evolvesFrom": ["skullmeramon"], "req": {}, "moves": [], "verified": false
+  },
+  {
+    "id": "beelzemon-bm", "name": "Beelzemon: Blast Mode", "stage": "Ultra", "attribute": "Dark", "type": "Virus",
+    "evolvesFrom": ["beelzemon"], "req": {}, "moves": [], "verified": false
+  }
+]

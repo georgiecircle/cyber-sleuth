@@ -1,0 +1,13 @@
+{
+  "name": "digimon-cyber-sleuth-companion",
+  "version": "0.1.0",
+  "description": "Fan-made companion site for Digimon Story: Cyber Sleuth - Complete Edition",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/engine.test.mjs",
+    "validate": "node tools/validate.mjs",
+    "csv": "node tools/csv-to-json.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "license": "MIT"
+}
