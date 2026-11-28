@@ -4,10 +4,11 @@
 // Leave the PASTE_ values alone and the site simply runs without accounts.
 
 export const firebaseConfig = {
-  apiKey: "PASTE_API_KEY",
-  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
-  projectId: "PASTE_PROJECT_ID",
-  storageBucket: "PASTE_PROJECT_ID.appspot.com",
-  messagingSenderId: "PASTE_SENDER_ID",
-  appId: "PASTE_APP_ID",
+  apiKey: "AIzaSyC5r0Tuz0FthCkTS5vHAZSF_FreF3DTUvU",
+  authDomain: "cyber-sleuth-dante.firebaseapp.com",
+  projectId: "cyber-sleuth-dante",
+  storageBucket: "cyber-sleuth-dante.firebasestorage.app",
+  messagingSenderId: "1096695350000",
+  appId: "1:1096695350000:web:f50f8b408e36fc417f3835",
+  measurementId: "G-NE8ZH7LJMC",
 };
